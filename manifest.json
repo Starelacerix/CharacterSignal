@@ -1,0 +1,24 @@
+{
+  "name": "Character Signal",
+  "short_name": "Signal",
+  "description": "A paper-doll oracle PWA for building character concepts, visual blueprints, and Procreate-friendly drawing plans.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f9ead5",
+  "theme_color": "#f6d6b8",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "ICON-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "ICON-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
